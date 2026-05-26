@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment variables
+.env
+*/.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build outputs
+build/
+dist/
+*/build/
+*/dist/
+
+# Uploaded files (don't commit user uploads)
+backend/uploads/assignments/*
+backend/uploads/videos/*
+backend/uploads/materials/*
+
+# Keep the upload directories but not their contents
+!backend/uploads/assignments/.gitkeep
+!backend/uploads/videos/.gitkeep
+!backend/uploads/materials/.gitkeep
+
+# Testing
+coverage/
+.nyc_output/
+
+# Temporary files
+*.tmp
+*.temp

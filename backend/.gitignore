@@ -1,0 +1,13 @@
+node_modules/
+.env
+*.log
+
+# Uploaded files (don't commit user uploads)
+uploads/assignments/*
+uploads/videos/*
+uploads/materials/*
+
+# Keep the directories but not their contents
+!uploads/assignments/.gitkeep
+!uploads/videos/.gitkeep
+!uploads/materials/.gitkeep
